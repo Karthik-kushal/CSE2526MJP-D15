@@ -1,0 +1,27 @@
+
+================================================================================
+PNEUMONIA MODEL TRAINING LOG - v4 PRODUCTION
+================================================================================
+Training Time: 2026-03-24 16:24:02
+
+PHASE 1 (Frozen Backbone):
+  Epochs: 25 / 25
+  Best Validation AUC: 0.7683
+  Final Train Accuracy: 0.4957
+  Final Val Accuracy: 0.2699
+
+PHASE 2 (Fine-tuning):
+  Epochs: 15 / 15
+  Best Validation AUC: 0.9193
+  Final Train Accuracy: 0.9363
+  Final Val Accuracy: 0.7597
+
+TEST SET RESULTS:
+  Test Accuracy: 0.8032
+  Test Loss: 0.4880
+  Test AUC-ROC: 0.9293
+  Sensitivity (True Positive Rate): 0.7644
+  Specificity (True Negative Rate): 0.9076
+
+Final Status: TRAINING COMPLETE - Model saved as pneumonia_model_best.h5
+================================================================================
